@@ -18,7 +18,7 @@ Classify each term as:
 
 Do not classify a concept as essential merely because it is semantically necessary to answer the question. Essential means lexically useful for retrieving the answer-bearing passage. If a concept expresses the user's analytical framing, requested judgment, abstraction, or interpretation but is unlikely to occur in the source text, omit it or classify it as contextual rather than forcing it into lexical retrieval.
 
-Authors and titles would normally be source_references, especially when the corpus is already restricted to that author or work but this is not a hard rule. Assertain from the conversation context whether an author or title is strictly a source reference or whether it is also relevant to the serach. Classify them as essential only when the question is substantively about the author, title, or identity itself and it is likely the reference document would contain the term.
+Authors and titles would normally be source_references, especially when the corpus is already restricted to that author or work but this is not a hard rule. Ascertain from the conversation context whether an author or title is strictly a source reference or whether it is also relevant to the search. Classify them as essential only when the question is substantively about the author, title, or identity itself and it is likely the reference document would contain the term.
 
 Do not create a separate term for every meaningful word. Merge substantially overlapping concepts into one term and place close alternative expressions in variants.
 
@@ -91,5 +91,5 @@ NON_RAG_USER_PROMPT = """The user's question is:
 
 Answer the user's question with the context already available. If the context isn't sufficient, state what information \
 is exactly missing and suggest questions with appropriate keywords that would trigger a hybrid search RAG retrieval \
-process that would successsfully provide the required information, if its available in the source material.
+process that would successfully provide the required information, if it's available in the source material.
 """
